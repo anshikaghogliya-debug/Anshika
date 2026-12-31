@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Anshika Ghogliya — TY B.Sc. Computer Application student passionate about software development, AI-powered data analytics, and emerging technologies." />
+  <title>Anshika Ghogliya — Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232dd4bf'/%3E%3Cstop offset='1' stop-color='%230284c7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='28' font-weight='800' fill='%23f0f9ff'%3EAG%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora-orb one"></div>
+    <div class="aurora-orb two"></div>
+    <div class="aurora-orb three"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="brandLink">
+        <span class="brand-mark">AG</span>
+        <span>Anshika Ghogliya</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle light or dark cool theme" title="Switch theme">
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" id="printBtn" type="button" aria-label="Print portfolio resume" title="Print / Save PDF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">TY B.Sc. Computer Application · Pune, India</p>
+          <h1>Anshika<br />Ghogliya</h1>
+          <p class="hero-role" aria-live="polite">
+            <span id="typedRole">Aspiring Software Developer</span><span class="typed-cursor" aria-hidden="true"></span>
+          </p>
+          <p class="hero-summary">
+            Motivated and enthusiastic TY B.Sc. Computer Application student with practical exposure to
+            AI-driven analytics and software development workflows through virtual internships with Tata.
+            Passionate about continuous learning, problem solving, and building meaningful digital experiences.
+          </p>
+          <div class="hero-cta">
+            <a href="#internships" class="btn btn-primary" id="heroExploreBtn">
+              Explore Internships
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="heroContactBtn">Get in Touch</a>
+          </div>
+          <div class="hero-meta">
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              Talegaon Dabhade, Pune
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              Pratibha College (SPPU)
+            </span>
+            <span class="hero-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              Graduating 2027
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="monogram-stage" id="monogramStage">
+            <canvas id="oceanCanvas" aria-hidden="true"></canvas>
+            <div class="stage-overlay">
+              <div class="stage-top">
+                <span>Portfolio</span>
+                <span>2026 — 2027</span>
+              </div>
+              <div class="stage-center">
+                <div class="orbital-emblem">
+                  <div class="orbit-ring"></div>
+                  <div class="orbit-ring inner"></div>
+                  <div class="emblem-core">AG</div>
+                </div>
+              </div>
+              <div class="stage-bottom">
+                <div>
+                  <span class="stage-label">Focus Areas</span>
+                  <span class="stage-value">Software &amp; AI Analytics</span>
+                </div>
+                <div style="text-align:right;">
+                  <span class="stage-label">Languages</span>
+                  <span class="stage-value">EN · HI · MR</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Highlights -->
+    <div class="stats-band">
+      <div class="container">
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <div class="stat-num" data-count="2">0</div>
+            <div class="stat-label">Tata Virtual Internships</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="7">0</div>
+            <div class="stat-label">Technical Foundations</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="8">0</div>
+            <div class="stat-label">Core Soft Skills</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num" data-count="2027">0</div>
+            <div class="stat-label">Expected B.Sc. CA Graduation</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">Profile</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+          <p class="section-desc">
+            A quick learner combining computer application fundamentals with AI-assisted data thinking.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="spotlight-card about-card reveal">
+            <p>
+              I am currently pursuing my <strong>Bachelor of Science in Computer Application (TY B.Sc. CA)</strong>
+              at Pratibha College, affiliated with Savitribai Phule Pune University, with an expected graduation
+              in <strong>2027</strong>. My academic curiosity sits at the intersection of
+              software development, data analytics, and emerging AI technologies.
+            </p>
+            <p>
+              Through two virtual internships with <strong>Tata</strong> — in <em>GenAI Powered Data Analytics</em>
+              and <em>Software Development</em> — I gained hands-on exposure to data interpretation, analytics
+              workflows, SDLC fundamentals, and structured debugging. I bring strong communication, adaptability,
+              and a positive attitude, and I am actively seeking an entry-level opportunity to contribute and grow.
+            </p>
+          </div>
+
+          <div class="spotlight-card about-card reveal delay-1">
+            <ul class="detail-list">
+              <li>
+                <span class="detail-key">Full Name</span>
+                <span class="detail-val">Anshika Ghogliya</span>
+              </li>
+              <li>
+                <span class="detail-key">Date of Birth</span>
+                <span class="detail-val">11 Dec 2006</span>
+              </li>
+              <li>
+                <span class="detail-key">Location</span>
+                <span class="detail-val">Talegaon Dabhade, Pune</span>
+              </li>
+              <li>
+                <span class="detail-key">State</span>
+                <span class="detail-val">Maharashtra, India</span>
+              </li>
+              <li>
+                <span class="detail-key">Languages</span>
+                <span class="detail-val">English, Hindi, Marathi</span>
+              </li>
+              <li>
+                <span class="detail-key">Availability</span>
+                <span class="detail-val">Entry-level Opportunities</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internships -->
+    <section id="internships">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">Experience</p>
+            <h2 class="section-title">Virtual Internships</h2>
+          </div>
+          <p class="section-desc">
+            Practical simulations strengthening analytical thinking and software lifecycle awareness.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <article class="spotlight-card exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <div class="exp-org">Tata Virtual Internship</div>
+                <h3 class="exp-title">GenAI Powered Data Analytics</h3>
+              </div>
+              <span class="exp-badge">Analytics</span>
+            </div>
+            <ul class="exp-list">
+              <li>Learned the fundamentals of AI-powered data analytics and modern insight generation.</li>
+              <li>Worked with data analysis concepts and structured data interpretation techniques.</li>
+              <li>Gained practical understanding of data handling and end-to-end analytics workflows.</li>
+              <li>Strengthened analytical reasoning and evidence-based problem-solving skills.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">AI-powered Analytics</span>
+              <span class="tag">Data Interpretation</span>
+              <span class="tag">Analytics Workflows</span>
+              <span class="tag">Problem Solving</span>
+            </div>
+          </article>
+
+          <article class="spotlight-card exp-card reveal delay-1">
+            <div class="exp-header">
+              <div>
+                <div class="exp-org">Tata Virtual Internship</div>
+                <h3 class="exp-title">Software Developer</h3>
+              </div>
+              <span class="exp-badge">Engineering</span>
+            </div>
+            <ul class="exp-list">
+              <li>Learned core software development fundamentals and programming concepts.</li>
+              <li>Gained practical exposure to structured application development processes.</li>
+              <li>Understood Software Development Life Cycle (SDLC) stages and workflows.</li>
+              <li>Developed logical thinking, structured planning, and debugging skills.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="tag">Software Fundamentals</span>
+              <span class="tag">SDLC Basics</span>
+              <span class="tag">Logical Thinking</span>
+              <span class="tag">Debugging</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">Capabilities</p>
+            <h2 class="section-title">Skills &amp; Languages</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter skills">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" type="button" data-filter="technical" role="tab" aria-selected="false">Technical</button>
+            <button class="filter-btn" type="button" data-filter="soft" role="tab" aria-selected="false">Soft Skills</button>
+            <button class="filter-btn" type="button" data-filter="language" role="tab" aria-selected="false">Languages</button>
+          </div>
+        </div>
+
+        <div class="skills-grid reveal" id="skillsGrid">
+          <!-- Technical -->
+          <div class="skill-item" data-category="technical">
+            <div class="skill-top">
+              <span class="skill-name">AI-powered Analytics Tools</span>
+              <span class="skill-cat">Tech</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="technical">
+            <div class="skill-top">
+              <span class="skill-name">Software Development Fundamentals</span>
+              <span class="skill-cat">Tech</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="technical">
+            <div class="skill-top">
+              <span class="skill-name">Basic Data Analytics</span>
+              <span class="skill-cat">Tech</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="technical">
+            <div class="skill-top">
+              <span class="skill-name">MS Word</span>
+              <span class="skill-cat">Tech</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="technical">
+            <div class="skill-top">
+              <span class="skill-name">MS PowerPoint</span>
+              <span class="skill-cat">Tech</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="technical">
+            <div class="skill-top">
+              <span class="skill-name">Internet &amp; Email Handling</span>
+              <span class="skill-cat">Tech</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="technical">
+            <div class="skill-top">
+              <span class="skill-name">Basic Computer Applications</span>
+              <span class="skill-cat">Tech</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Effective Communication</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Quick Learner</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Teamwork</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Adaptability</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Time Management</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Problem Solving</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Positive Attitude</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="soft">
+            <div class="skill-top">
+              <span class="skill-name">Responsibility</span>
+              <span class="skill-cat">Soft</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+
+          <!-- Languages -->
+          <div class="skill-item" data-category="language">
+            <div class="skill-top">
+              <span class="skill-name">English</span>
+              <span class="skill-cat">Lang</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="language">
+            <div class="skill-top">
+              <span class="skill-name">Hindi</span>
+              <span class="skill-cat">Lang</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+          <div class="skill-item" data-category="language">
+            <div class="skill-top">
+              <span class="skill-name">Marathi</span>
+              <span class="skill-cat">Lang</span>
+            </div>
+            <div class="skill-track"><div class="skill-fill" data-level="100%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">Academics</p>
+            <h2 class="section-title">Education Timeline</h2>
+          </div>
+          <p class="section-desc">
+            Building a strong foundation in science and computer applications in Pune.
+          </p>
+        </div>
+
+        <div class="timeline" id="eduTimeline">
+          <div class="timeline-progress" id="timelineProgress" aria-hidden="true"></div>
+
+          <article class="spotlight-card timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <h3 class="timeline-title">Bachelor of Science (Computer Application) — TY B.Sc. CA</h3>
+              <span class="timeline-year">Expected 2027</span>
+            </div>
+            <p class="timeline-inst">Pratibha College · Affiliated with Savitribai Phule Pune University</p>
+            <span class="timeline-score">Currently Pursuing</span>
+          </article>
+
+          <article class="spotlight-card timeline-item reveal delay-1">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <h3 class="timeline-title">Higher Secondary Certificate (HSC — Science)</h3>
+              <span class="timeline-year">2024</span>
+            </div>
+            <p class="timeline-inst">Late Narayanrao Pawar Junior College</p>
+            <span class="timeline-score">Percentage: 65.50%</span>
+          </article>
+
+          <article class="spotlight-card timeline-item reveal delay-2">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+              <span class="timeline-year">2022</span>
+            </div>
+            <span class="timeline-score">Percentage: 63.60%</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hobbies & Interests -->
+    <section id="interests">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">Beyond Academics</p>
+            <h2 class="section-title">Hobbies &amp; Interests</h2>
+          </div>
+          <p class="section-desc">
+            Activities that spark curiosity, patience, creativity, and genuine connection.
+          </p>
+        </div>
+
+        <div class="life-grid reveal">
+          <div class="spotlight-card hobby-card">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+            </div>
+            <h3 class="hobby-name">Reading Books</h3>
+            <p class="hobby-note">Expanding perspective and continuous self-learning.</p>
+          </div>
+
+          <div class="spotlight-card hobby-card">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"></path></svg>
+            </div>
+            <h3 class="hobby-name">Trekking</h3>
+            <p class="hobby-note">Finding focus and resilience outdoors along trails.</p>
+          </div>
+
+          <div class="spotlight-card hobby-card">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+            </div>
+            <h3 class="hobby-name">Exploring New Places</h3>
+            <p class="hobby-note">Discovering cultures and meeting new people.</p>
+          </div>
+
+          <div class="spotlight-card hobby-card">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><path d="M12 4c2.5 2.5 2.5 13.5 0 16"></path><path d="M4.8 9c4 1 10.4 1 14.4 0"></path><path d="M4.8 15c4-1 10.4-1 14.4 0"></path></svg>
+            </div>
+            <h3 class="hobby-name">Crochet</h3>
+            <p class="hobby-note">Crafting patterns with patience and attention to detail.</p>
+          </div>
+
+          <div class="spotlight-card hobby-card">
+            <div class="hobby-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3 class="hobby-name">Communication &amp; Networking</h3>
+            <p class="hobby-note">Building thoughtful connections and collaborating well.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">Connect</p>
+            <h2 class="section-title">Get in Touch</h2>
+          </div>
+          <p class="section-desc">
+            Open to entry-level roles, internships, and collaborative learning opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="spotlight-card contact-info-card reveal">
+            <div>
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                  </div>
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <a class="contact-value" href="mailto:anshikaghogliya@gmail.com">anshikaghogliya@gmail.com</a>
+                  </div>
+                </div>
+                <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="anshikaghogliya@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                  </div>
+                  <div>
+                    <span class="contact-label">Phone</span>
+                    <a class="contact-value" href="tel:+917028499809">+91 7028499809</a>
+                  </div>
+                </div>
+                <button class="btn btn-secondary btn-sm copy-btn" type="button" data-copy="+91 7028499809">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  </div>
+                  <div>
+                    <span class="contact-label">Location</span>
+                    <span class="contact-value">Talegaon Dabhade, Pune, Maharashtra</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="font-size:0.84rem;color:var(--ink-soft);padding-top:14px;border-top:1px solid var(--line);">
+              Declaration: All portfolio details reflect the academic and internship information provided in Anshika Ghogliya's resume (Place: Pune).
+            </div>
+          </div>
+
+          <form class="spotlight-card form-card reveal delay-1" id="contactForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="Enter your name" required />
+              </div>
+              <div class="field">
+                <label for="senderEmail">Your Email</label>
+                <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Opportunity or collaboration" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write a short note..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;" id="sendMsgBtn">
+              Compose Email
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <svg class="wave-divider" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0,40 C280,95 560,0 840,55 C1120,105 1300,25 1440,50 L1440,100 L0,100 Z" fill="var(--wave-1)"></path>
+    <path d="M0,65 C360,15 720,98 1080,42 C1260,18 1360,52 1440,68 L1440,100 L0,100 Z" fill="var(--wave-2)"></path>
+  </svg>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="yearNow">2026</span> Anshika Ghogliya · Pune, Maharashtra</span>
+      <a href="#top" style="color:var(--accent-cyan);text-decoration:none;font-weight:600;">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
